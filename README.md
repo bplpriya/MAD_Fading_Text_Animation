@@ -14,5 +14,3 @@ This project demonstrates animation concepts in Flutter by creating a **fading t
 - Flutter
 - Dart
 - [flutter_colorpicker](https://pub.dev/packages/flutter_colorpicker)
-
-## 📂 Project Structure
